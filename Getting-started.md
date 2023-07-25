@@ -1,5 +1,5 @@
 # Installation
-1. Download the plugin
+1. Download the plugin from [Spigot](https://www.spigotmc.org/resources/rof_antivpn.111408/)
 2. Stop your server
 3. place a **.jar** file in *yourserver/plugins*
 4. Restart the server
