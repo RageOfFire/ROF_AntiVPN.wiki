@@ -9,3 +9,4 @@ A default command of plugin is **/rofvpn** or **/vpn**
 |-------------------|------------------------------------------------------|
 | rofvpn.admin      | Allow to access **reload** and **setapikey** command |
 | rofvpn.bypass     | Bypass VPN check                                     |
+| rofvpn.alert      | Allow to get alert when someone got VPN/Proxy flag   |
