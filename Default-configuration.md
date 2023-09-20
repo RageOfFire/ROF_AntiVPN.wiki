@@ -15,6 +15,8 @@ logs:
   console: true
   player: true
   file: false
+# This option will kick player when detect VPN/proxy
+kick-player: true
 
 #####################################################
 #               Message                             #
